@@ -1,0 +1,4 @@
+NAME   FSTYPE FSVER LABEL  UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
+sda                                                                            
+├─sda1 vfat   FAT32 bootfs 5DC7-F115                             439.7M    14% /boot/firmware
+└─sda2 ext4   1.0   rootfs a36be96c-66be-4487-a7a6-0481bca99d89  861.5G     1% /
